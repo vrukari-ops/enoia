@@ -1,0 +1,28 @@
+---
+alwaysApply: true
+---
+# Component Source Rule
+
+All UI components must be sourced from [21st.dev/community/components](https://21st.dev/community/components).
+
+## How to Install a Component
+
+```bash
+npx shadcn@latest add "https://21st.dev/r/<author>/<component-name>"
+```
+
+This installs the component into `src/components/ui/` — never copy-paste manually.
+
+## Stack
+
+- **Tailwind CSS v4** — all styling
+- **framer-motion** — all animations
+- **lucide-react** — all icons
+- **shadcn/ui** — the component installer engine
+
+## Rules
+
+- Never install component libraries other than those above.
+- Never write raw CSS for components that exist on 21st.dev.
+- Always check 21st.dev first before building any new UI element from scratch.
+- Use `@/components/ui/` import paths for all installed components.
